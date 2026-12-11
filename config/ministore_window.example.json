@@ -1,0 +1,19 @@
+{
+  "room_type_ids": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008
+  ],
+  "date_start": "2026-11-20",
+  "date_end": "2026-11-30",
+  "ttl_minutes": 60,
+  "expected_cells": 88,
+  "endpoint": "http://127.0.0.1:18081/api/pricing/ministore-final",
+  "reverify_endpoint": "http://127.0.0.1:18081/api/pricing/ministore-final-reverify",
+  "ssh_target": "YOUR_VPS_USER@YOUR_VPS_HOST"
+}

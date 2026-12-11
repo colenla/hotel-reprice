@@ -1,0 +1,27 @@
+{
+  "collected_at": "2026-12-05 18:39:39 Asia/Shanghai",
+  "master_policy_version": "2026-11-19-t30-user",
+  "master_policy_text": "每次价格变动都由大模型计算并遵循；月营收目标由运营方在总策略中配置（房费+平台补贴不扣佣，仅目标不保证）；当天早上恢复锚点价格；降价未来房间以促售；不能违背进单调价；改总策略须用户两次独立确认。",
+  "trigger": "manual_review",
+  "month_target": {
+    "amount": 70000,
+    "caliber": "room_fee_plus_platform_subsidy_no_commission",
+    "guarantee": false
+  },
+  "pending_params": [
+    "morning_restore_clock",
+    "on_order_protection_duration",
+    "morning_restore_vs_on_order_conflict_rule",
+    "amplitude_cap",
+    "authorized_date_window_beyond_temp_freeze"
+  ],
+  "base_ref_cells": [
+    {
+      "stay_date": "2026-11-21",
+      "room_type": "示例房型A",
+      "P_monthly_or_temp_base": 300,
+      "source": "temp_freeze_ledger_22_30_acting_as_base_ref"
+    }
+  ],
+  "note": "Script does not invent P_proposed. Provide --artifact-json from LLM."
+}

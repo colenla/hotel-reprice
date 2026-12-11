@@ -1,0 +1,34 @@
+[
+  {
+    "room_type_id": 1001,
+    "room_type": "电竞大床"
+  },
+  {
+    "room_type_id": 1002,
+    "room_type": "电竞双人"
+  },
+  {
+    "room_type_id": 1003,
+    "room_type": "电竞四人"
+  },
+  {
+    "room_type_id": 1004,
+    "room_type": "电竞单人"
+  },
+  {
+    "room_type_id": 1005,
+    "room_type": "豪华单人"
+  },
+  {
+    "room_type_id": 1006,
+    "room_type": "豪华浴缸"
+  },
+  {
+    "room_type_id": 1007,
+    "room_type": "商务大床"
+  },
+  {
+    "room_type_id": 1008,
+    "room_type": "商务双床"
+  }
+]

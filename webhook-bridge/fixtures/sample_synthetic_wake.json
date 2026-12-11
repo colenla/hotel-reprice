@@ -1,0 +1,15 @@
+{
+  "schema": "keyi.platform.order_wake.v1",
+  "source": "keyi-hostex-order-webhook-bridge",
+  "hint": "wake_on_order",
+  "synthetic": true,
+  "dry_run_only": true,
+  "event": {
+    "event": "reservation_created",
+    "event_id": "SYNTHEXAMPLE0001",
+    "reservation_code": "SYNTHETIC",
+    "stay_code": "SYNTHETIC",
+    "property_id": 0,
+    "timestamp": "2026-11-19T15:00:00Z"
+  }
+}

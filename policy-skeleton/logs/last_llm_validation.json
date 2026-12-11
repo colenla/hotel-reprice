@@ -1,0 +1,12 @@
+{
+  "mode": "dry_run_validate",
+  "at": "2026-12-05 18:39:39 Asia/Shanghai",
+  "ok": true,
+  "write_allowed": false,
+  "errors": [],
+  "warnings": [
+    "missing_model_id"
+  ],
+  "write_attempted": false,
+  "write_path_armed_but_suppressed": false
+}

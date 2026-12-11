@@ -1,0 +1,17 @@
+{
+  "schema": "keyi.hostex.order_webhook.v1",
+  "received_at": "2026-11-19T15:00:00.000Z",
+  "event": {
+    "event": "reservation_created",
+    "event_id": "01EXAMPLEULIDBRIDGE00001",
+    "reservation_code": "EXAMPLE",
+    "stay_code": "EXAMPLE",
+    "property_id": 0,
+    "timestamp": "2026-11-19T15:00:00Z"
+  },
+  "details": {
+    "reservation_count": 0,
+    "stays": []
+  },
+  "note": "example only — no real order"
+}

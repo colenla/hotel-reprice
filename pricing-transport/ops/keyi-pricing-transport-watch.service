@@ -1,0 +1,13 @@
+[Unit]
+Description=Watch the pricing inbox and hand one snapshot to the VPS writer
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/keyi-pricing-transport
+ExecStart=/usr/bin/python3.11 -m keyi_pricing_transport.cli watch --inbox ${KEYI_TRANSPORT_INBOX:-/var/lib/hostex-reprice/ministore-inbox} --ssh-target YOUR_VPS_USER@YOUR_VPS_HOST --interval 5
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+# This unit does not POST and does not read /etc/keyi-pricing-push.token.
+# The shared inbox is not a VPS source until this watch copies a snapshot.

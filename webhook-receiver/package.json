@@ -1,0 +1,14 @@
+{
+  "name": "keyi-hostex-order-webhook-receiver",
+  "version": "2026.11.19",
+  "private": true,
+  "type": "module",
+  "description": "Hostex order webhook receiver package for 改价系统 (no secrets)",
+  "scripts": {
+    "test": "node tests/test_receiver.mjs",
+    "start": "node src/hostex-order-webhook-receiver.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

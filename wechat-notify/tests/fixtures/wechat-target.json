@@ -1,0 +1,6 @@
+{
+  "nickname": "example-user",
+  "machine": "EXAMPLE_MACHINE",
+  "api": "http://127.0.0.1:9/",
+  "to_wxid": "wxid_EXAMPLE_DO_NOT_USE"
+}

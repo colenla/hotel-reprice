@@ -1,0 +1,6 @@
+{
+  "nickname": "YOUR_WECHAT_NICKNAME",
+  "machine": "YOUR_WINDOWS_MACHINE_ID",
+  "api": "http://127.0.0.1:YOUR_COLEN_PORT/",
+  "to_wxid": "YOUR_WXID_DO_NOT_COMMIT"
+}

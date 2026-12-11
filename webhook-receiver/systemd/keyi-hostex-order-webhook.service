@@ -1,0 +1,24 @@
+[Unit]
+Description=Keyi Hostex order webhook receiver (no price writes)
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/keyi-hostex-order-webhook
+Environment=LISTEN_HOST=127.0.0.1
+Environment=LISTEN_PORT=8791
+Environment=WEBHOOK_PATH=/keyi-reprice/api/events/hostex-orders
+Environment=HOSTEX_ORDER_WEBHOOK_SECRET_FILE=/etc/keyi-hostex-order-webhook.secret
+Environment=HOSTEX_READONLY_TOKEN_FILE=/etc/keyi-hostex-readonly.token
+Environment=ORDER_EVENT_QUEUE_DIR=/var/lib/keyi-hostex-order-webhook/queue
+Environment=ORDER_EVENT_DEDUP_FILE=/var/lib/keyi-hostex-order-webhook/dedup.json
+Environment=ORDER_EVENT_FETCH_DETAILS=1
+ExecStart=/usr/bin/node /opt/keyi-hostex-order-webhook/hostex-order-webhook-receiver.mjs
+Restart=on-failure
+RestartSec=3
+# No Hostex token in unit file body; secrets stay in 0600 files.
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=Apply one staged weidian final-price snapshot as the only writer
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/keyi-pricing-transport
+ExecStart=/usr/bin/python3.11 -m keyi_pricing_transport.cli apply --current /var/lib/keyi-pricing-transport/incoming/current
+TimeoutStartSec=75
+NoNewPrivileges=true
+# Token stays in /etc/keyi-pricing-push.token on this VPS. Do not pass it on the command line.
+# /usr/bin/python3 on this VPS is 3.6. ExecStart must stay python3.11. A python311.conf drop-in is fine if it also uses python3.11.
+# Do not enable keyi-pricing-adapter.timer. That timer republishes the frozen 72-cell CSV.

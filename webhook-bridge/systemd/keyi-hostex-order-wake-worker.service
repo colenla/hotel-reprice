@@ -1,0 +1,22 @@
+[Unit]
+Description=Keyi Hostex order queue → platform routine wake worker
+After=network.target keyi-hostex-order-webhook.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/keyi-hostex-order-webhook-bridge
+Environment=ORDER_EVENT_QUEUE_DIR=/var/lib/keyi-hostex-order-webhook/queue
+Environment=ORDER_EVENT_DONE_DIR=/var/lib/keyi-hostex-order-webhook/forwarded
+Environment=ORDER_EVENT_FAIL_DIR=/var/lib/keyi-hostex-order-webhook/forward_failed
+Environment=ORDER_WAKE_DEDUP_FILE=/var/lib/keyi-hostex-order-webhook/wake_dedup.json
+Environment=ORDER_WAKE_URL_FILE=/etc/keyi-platform-order-wake.url
+Environment=ORDER_WAKE_TOKEN_FILE=/etc/keyi-platform-order-wake.token
+Environment=ORDER_WAKE_POLL_MS=2000
+ExecStart=/usr/bin/node /opt/keyi-hostex-order-webhook-bridge/queue-to-platform-worker.mjs
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

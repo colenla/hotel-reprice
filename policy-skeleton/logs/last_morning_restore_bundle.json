@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-05 18:39:39 Asia/Shanghai",
+  "trigger": "morning_restore",
+  "stay_date": "2026-12-05",
+  "candidate_clock_asia_shanghai": "08:00",
+  "clock_status": "PENDING_USER_APPROVAL",
+  "master_policy_version": "2026-11-19-t30-user",
+  "conflict_pending": [
+    "if on-order protection covers this stay_date, restore vs protection order UNDEFINEDINED",
+    "on_order_protection_duration undefined"
+  ],
+  "routine": "NOT_CREATED",
+  "write_attempted": false,
+  "note": "Requires LLM artifact; script will not invent restore prices"
+}

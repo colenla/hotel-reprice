@@ -1,0 +1,8 @@
+{
+  "listing_ids": [
+    "LISTING_CHAOTUAN_01",
+    "LISTING_CHAOTUAN_02",
+    "LISTING_CHAOTUAN_03"
+  ],
+  "note": "Meituan 超团/团购 listing ids that Hostex cannot reprice. Replace with your own; never commit real ids if the repo is shared beyond ops."
+}

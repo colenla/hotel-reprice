@@ -1,0 +1,40 @@
+# secrets and local runtime
+.env
+.env.*
+!.env.example
+config/secrets/**
+!config/secrets/.gitignore
+!config/secrets/README.md
+**/*.token
+**/*-target.json
+!config/wechat-target.example.json
+!config/wechat-gateway.example.json
+config/listing_map.json
+config/tiktok_price_sync.json
+config/ministore_room_map.json
+config/ministore_window.json
+config/chaotuan_listings.json
+config/wechat-gateway.json
+config/history/*.csv
+!config/history/*.example.csv
+
+# runtime
+**/__pycache__/
+*.pyc
+*.pyo
+engine/state/
+engine/logs/
+order-monitor/state/
+order-monitor/logs/
+wechat-notify/outbox/
+wechat-notify/sent/
+wechat-notify/failures/
+wechat-notify/staging/
+wechat-notify/suppressed/
+var/
+*.log
+
+# editor / os
+.DS_Store
+.vscode/
+.idea/

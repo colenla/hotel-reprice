@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-11-19",
+  "before": {
+    "stay_key": "anon1",
+    "room_type": "电竞大床",
+    "check_in": "2026-11-22",
+    "check_out": "2026-11-24",
+    "status": "accepted"
+  },
+  "after": {
+    "stay_key": "anon1",
+    "room_type": "电竞大床",
+    "check_in": "2026-11-23",
+    "check_out": "2026-11-26",
+    "status": "accepted"
+  },
+  "expect_nights_union": ["2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25"]
+}

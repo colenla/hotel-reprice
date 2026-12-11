@@ -1,0 +1,11 @@
+{
+  "name": "keyi-hostex-readonly-proxy",
+  "version": "2026.11.19",
+  "private": true,
+  "type": "module",
+  "description": "Domestic VPS Hostex readonly GET forwarder (no secrets bundled)",
+  "scripts": {
+    "test": "node tests/test_proxy_allowlist.mjs && node tests/test_proxy_http.mjs",
+    "start": "node src/hostex-readonly-proxy.mjs"
+  }
+}

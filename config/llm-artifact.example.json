@@ -1,0 +1,28 @@
+{
+  "decision_id": "example-2026-11-21-morning",
+  "created_at": "2026-11-21T08:00:00+08:00",
+  "master_policy_version": "2026-11-19-t30-user",
+  "trigger": "morning_history_recompute",
+  "model_id": "YOUR_MODEL_LABEL",
+  "month_target_progress": {
+    "note": "只读进度输入，由运营方口径提供，非保证"
+  },
+  "cells": [
+    {
+      "room_type": "示例房型A",
+      "stay_date": "2026-11-21",
+      "P_monthly_anchor": 300,
+      "P_previous_target": 300,
+      "P_proposed": 320,
+      "rationale_short": "示例：由模型根据历史输入给出"
+    }
+  ],
+  "constraints_ack": {
+    "morning_restore": true,
+    "future_discount": true,
+    "on_order_protection": true
+  },
+  "on_order_protected_cells": [],
+  "unauthorized_params": [],
+  "write_allowed": false
+}

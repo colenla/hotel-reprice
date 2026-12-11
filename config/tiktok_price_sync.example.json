@@ -1,0 +1,68 @@
+{
+  "enabled": true,
+  "channel_type": "tiktok",
+  "channel_account_id": "YOUR_TIKTOK_CHANNEL_ACCOUNT_ID",
+  "username": "YOUR_TIKTOK_ACCOUNT_NAME",
+  "price_rule": "round(P/2)",
+  "do_not_use_meituan_price": true,
+  "do_not_apply_extra_discount": true,
+  "notes": "填写你自己的抖音渠道 listing。不要提交真实账号或 listing id。",
+  "listings": [
+    {
+      "room_type": "示例房型A",
+      "room_type_id": 1001,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_01",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型B",
+      "room_type_id": 1002,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_02",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型C",
+      "room_type_id": 1003,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_03",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型D",
+      "room_type_id": 1004,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_04",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型E",
+      "room_type_id": 1005,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_05",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型F",
+      "room_type_id": 1006,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_06",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型G",
+      "room_type_id": 1007,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_07",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "示例房型H",
+      "room_type_id": 1008,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_08",
+      "currency": "CNY"
+    }
+  ]
+}

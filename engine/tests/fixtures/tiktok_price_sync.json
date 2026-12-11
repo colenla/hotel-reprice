@@ -1,0 +1,63 @@
+{
+  "enabled": true,
+  "channel_type": "tiktok",
+  "price_rule": "round(P/2)",
+  "listings": [
+    {
+      "room_type": "电竞大床",
+      "room_type_id": 1001,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_01",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "电竞双人",
+      "room_type_id": 1002,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_02",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "电竞四人",
+      "room_type_id": 1003,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_03",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "电竞单人",
+      "room_type_id": 1004,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_04",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "豪华单人",
+      "room_type_id": 1005,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_05",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "豪华浴缸",
+      "room_type_id": 1006,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_06",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "商务大床",
+      "room_type_id": 1007,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_07",
+      "currency": "CNY"
+    },
+    {
+      "room_type": "商务双床",
+      "room_type_id": 1008,
+      "channel_type": "tiktok",
+      "listing_id": "LISTING_TIKTOK_08",
+      "currency": "CNY"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "room_type_id": 1001,
+    "room_type": "示例房型A"
+  },
+  {
+    "room_type_id": 1002,
+    "room_type": "示例房型B"
+  },
+  {
+    "room_type_id": 1003,
+    "room_type": "示例房型C"
+  },
+  {
+    "room_type_id": 1004,
+    "room_type": "示例房型D"
+  },
+  {
+    "room_type_id": 1005,
+    "room_type": "示例房型E"
+  },
+  {
+    "room_type_id": 1006,
+    "room_type": "示例房型F"
+  },
+  {
+    "room_type_id": 1007,
+    "room_type": "示例房型G"
+  },
+  {
+    "room_type_id": 1008,
+    "room_type": "示例房型H"
+  }
+]

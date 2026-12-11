@@ -1,0 +1,11 @@
+{
+  "name": "keyi-hostex-order-webhook-bridge",
+  "version": "2026.11.19",
+  "private": true,
+  "type": "module",
+  "description": "Queue→platform routine wake bridge (no secrets)",
+  "scripts": {
+    "test": "node tests/test_bridge.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

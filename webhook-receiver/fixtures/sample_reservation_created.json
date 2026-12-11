@@ -1,0 +1,8 @@
+{
+  "event": "reservation_created",
+  "event_id": "01EXAMPLEULID000000000001",
+  "reservation_code": "EXAMPLE",
+  "stay_code": "EXAMPLE",
+  "property_id": 0,
+  "timestamp": "2026-11-19T13:00:00Z"
+}

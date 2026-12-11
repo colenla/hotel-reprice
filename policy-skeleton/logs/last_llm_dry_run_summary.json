@@ -1,0 +1,8 @@
+{
+  "mode": "dry_run_input_only",
+  "at": "2026-12-05 18:39:39 Asia/Shanghai",
+  "trigger": "on_order",
+  "master_policy_version": "2026-11-19-t30-user",
+  "write_attempted": false,
+  "next": "supply --artifact-json with LLM output for validation"
+}

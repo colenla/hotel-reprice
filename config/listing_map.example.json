@@ -1,0 +1,98 @@
+[
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_01",
+    "room_type": "示例房型A",
+    "room_type_id": 1001
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_01",
+    "room_type": "示例房型A",
+    "room_type_id": 1001
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_02",
+    "room_type": "示例房型B",
+    "room_type_id": 1002
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_02",
+    "room_type": "示例房型B",
+    "room_type_id": 1002
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_03",
+    "room_type": "示例房型C",
+    "room_type_id": 1003
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_03",
+    "room_type": "示例房型C",
+    "room_type_id": 1003
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_04",
+    "room_type": "示例房型D",
+    "room_type_id": 1004
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_04",
+    "room_type": "示例房型D",
+    "room_type_id": 1004
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_05",
+    "room_type": "示例房型E",
+    "room_type_id": 1005
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_05",
+    "room_type": "示例房型E",
+    "room_type_id": 1005
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_06",
+    "room_type": "示例房型F",
+    "room_type_id": 1006
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_06",
+    "room_type": "示例房型F",
+    "room_type_id": 1006
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_07",
+    "room_type": "示例房型G",
+    "room_type_id": 1007
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_07",
+    "room_type": "示例房型G",
+    "room_type_id": 1007
+  },
+  {
+    "channel_type": "meituan_hotel",
+    "listing_id": "LISTING_MEITUAN_08",
+    "room_type": "示例房型H",
+    "room_type_id": 1008
+  },
+  {
+    "channel_type": "ctrip",
+    "listing_id": "LISTING_CTRIP_08",
+    "room_type": "示例房型H",
+    "room_type_id": 1008
+  }
+]
